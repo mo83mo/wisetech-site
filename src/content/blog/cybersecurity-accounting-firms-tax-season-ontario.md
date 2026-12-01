@@ -1,7 +1,7 @@
 ---
 title: "Cybersecurity for Accounting Firms During Tax Season: An Ontario Guide"
 metaTitle: "Accounting Firm Cybersecurity in Tax Season | WiseTech"
-description: "Accounting firm cybersecurity matters most from January to April. Learn the tax-season scams, controls and checklist Ontario and GTA firms need to put in place now."
+description: "Accounting firm cybersecurity matters most from January to April. Learn the tax-season scams, key controls and a checklist Ontario and GTA firms need now."
 pubDate: 2026-12-01
 category: "Cybersecurity"
 author: "WiseTech Team"
